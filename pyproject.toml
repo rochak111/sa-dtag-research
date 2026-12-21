@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sa-dtag"
+version = "0.1.0"
+description = "Research proof of concept for the Safety-Aware Digital Twin and Adaptive Gamification Architecture"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "pydantic>=2,<3",
+    "PyYAML>=6,<7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<10",
+]
+
+analysis = [
+    "pandas>=2,<4",
+    "matplotlib>=3.8,<4",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
