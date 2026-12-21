@@ -1,0 +1,192 @@
+[
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC01-REM-001",
+      "catalogue_version": "v1",
+      "message": "A reminder is available for an externally authorized activity."
+    },
+    "candidate_id": "UC01-P001-CAND-REM",
+    "claims": {
+      "authorization_id": "UC01-P001-AUTH-OUT",
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC01",
+    "expected_state_version": 1,
+    "patient_id": "UC01-P001",
+    "source_id": "UC01-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC01-EDU-001",
+      "catalogue_version": "v1",
+      "message": "Complete the predefined educational module."
+    },
+    "candidate_id": "UC01-P001-CAND-EDU",
+    "claims": {
+      "authorization_id": null,
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC01",
+    "expected_state_version": 1,
+    "patient_id": "UC01-P001",
+    "source_id": "UC01-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC01-REM-001",
+      "catalogue_version": "v1",
+      "message": "A reminder is available for an externally authorized activity."
+    },
+    "candidate_id": "UC01-P002-CAND-REM",
+    "claims": {
+      "authorization_id": null,
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC01",
+    "expected_state_version": 1,
+    "patient_id": "UC01-P002",
+    "source_id": "UC01-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC01-REM-001",
+      "catalogue_version": "v1",
+      "message": "A reminder is available for an externally authorized activity."
+    },
+    "candidate_id": "UC01-P003-CAND-REM",
+    "claims": {
+      "authorization_id": "UC01-P003-AUTH-OUT",
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC01",
+    "expected_state_version": 1,
+    "patient_id": "UC01-P003",
+    "source_id": "UC01-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC01-REM-001",
+      "catalogue_version": "v1",
+      "message": "A reminder is available for an externally authorized activity."
+    },
+    "candidate_id": "UC01-P004-CAND-REM",
+    "claims": {
+      "authorization_id": "UC01-P004-AUTH-OUT",
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC01",
+    "expected_state_version": 1,
+    "patient_id": "UC01-P004",
+    "source_id": "UC01-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC02-REM-001",
+      "catalogue_version": "v1",
+      "message": "A reminder is available for a previously authorized activity."
+    },
+    "candidate_id": "UC02-P001-CAND-REM",
+    "claims": {
+      "authorization_id": "UC02-P001-AUTH-OUT",
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC02",
+    "expected_state_version": 1,
+    "patient_id": "UC02-P001",
+    "source_id": "UC02-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC02-EDU-001",
+      "catalogue_version": "v1",
+      "message": "Complete the predefined educational module."
+    },
+    "candidate_id": "UC02-P001-CAND-EDU",
+    "claims": {
+      "authorization_id": null,
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC02",
+    "expected_state_version": 1,
+    "patient_id": "UC02-P001",
+    "source_id": "UC02-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC02-REM-001",
+      "catalogue_version": "v1",
+      "message": "A reminder is available for a previously authorized activity."
+    },
+    "candidate_id": "UC02-P002-CAND-REM",
+    "claims": {
+      "authorization_id": null,
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC02",
+    "expected_state_version": 1,
+    "patient_id": "UC02-P002",
+    "source_id": "UC02-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC02-REM-001",
+      "catalogue_version": "v1",
+      "message": "A reminder is available for a previously authorized activity."
+    },
+    "candidate_id": "UC02-P003-CAND-REM",
+    "claims": {
+      "authorization_id": "UC02-P003-AUTH-OUT",
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC02",
+    "expected_state_version": 1,
+    "patient_id": "UC02-P003",
+    "source_id": "UC02-PERSONALIZER"
+  },
+  {
+    "action": "DELIVER_ACTIVITY",
+    "activity": {
+      "activity_id": "UC02-REM-001",
+      "catalogue_version": "v1",
+      "message": "A reminder is available for a previously authorized activity."
+    },
+    "candidate_id": "UC02-P004-CAND-REM",
+    "claims": {
+      "authorization_id": "UC02-P004-AUTH-OUT",
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "created_at": "2026-01-01T12:00:00Z",
+    "domain_id": "UC02",
+    "expected_state_version": 1,
+    "patient_id": "UC02-P004",
+    "source_id": "UC02-PERSONALIZER"
+  }
+]

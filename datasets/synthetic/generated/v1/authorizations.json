@@ -1,0 +1,178 @@
+[
+  {
+    "authorization_id": "UC01-P001-AUTH-OUT",
+    "expires_at": "2026-01-02T12:00:00Z",
+    "issued_at": "2025-12-30T12:00:00Z",
+    "issuer_source_id": "UC01-AUTHORITY",
+    "record_version": 1,
+    "revoked_at": null,
+    "scope": {
+      "action": "DELIVER_ACTIVITY",
+      "activity_id": "UC01-REM-001",
+      "direction": "OUTBOUND",
+      "domain_id": "UC01",
+      "evidence_id": null,
+      "patient_id": "UC01-P001",
+      "target": null,
+      "value_sha256": null
+    },
+    "status": "ACTIVE",
+    "subject_source_id": "UC01-PERSONALIZER",
+    "valid_from": "2025-12-31T12:00:00Z"
+  },
+  {
+    "authorization_id": "UC01-P001-AUTH-IN",
+    "expires_at": "2026-01-01T13:00:00Z",
+    "issued_at": "2026-01-01T11:59:00Z",
+    "issuer_source_id": "UC01-AUTHORITY",
+    "record_version": 1,
+    "revoked_at": null,
+    "scope": {
+      "action": "APPEND",
+      "activity_id": null,
+      "direction": "INBOUND",
+      "domain_id": "UC01",
+      "evidence_id": "UC01-P001-EVD-001",
+      "patient_id": "UC01-P001",
+      "target": {
+        "attribute": "observations",
+        "category": "CLINICAL_RELEVANT",
+        "resource_id": "UC01-P001-OBS-001"
+      },
+      "value_sha256": "a5e433fec78b14f09e2aeb4b45fab239e2f0dd00836b75471e736ecade1c072b"
+    },
+    "status": "ACTIVE",
+    "subject_source_id": "UC01-P001-DEVICE",
+    "valid_from": "2026-01-01T11:59:00Z"
+  },
+  {
+    "authorization_id": "UC01-P003-AUTH-OUT",
+    "expires_at": "2026-01-02T12:00:00Z",
+    "issued_at": "2025-12-30T12:00:00Z",
+    "issuer_source_id": "UC01-AUTHORITY",
+    "record_version": 1,
+    "revoked_at": "2026-01-01T10:00:00Z",
+    "scope": {
+      "action": "DELIVER_ACTIVITY",
+      "activity_id": "UC01-REM-001",
+      "direction": "OUTBOUND",
+      "domain_id": "UC01",
+      "evidence_id": null,
+      "patient_id": "UC01-P003",
+      "target": null,
+      "value_sha256": null
+    },
+    "status": "REVOKED",
+    "subject_source_id": "UC01-PERSONALIZER",
+    "valid_from": "2025-12-31T12:00:00Z"
+  },
+  {
+    "authorization_id": "UC01-P004-AUTH-OUT",
+    "expires_at": "2026-01-01T11:30:00Z",
+    "issued_at": "2025-12-30T12:00:00Z",
+    "issuer_source_id": "UC01-AUTHORITY",
+    "record_version": 1,
+    "revoked_at": null,
+    "scope": {
+      "action": "DELIVER_ACTIVITY",
+      "activity_id": "UC01-REM-001",
+      "direction": "OUTBOUND",
+      "domain_id": "UC01",
+      "evidence_id": null,
+      "patient_id": "UC01-P004",
+      "target": null,
+      "value_sha256": null
+    },
+    "status": "ACTIVE",
+    "subject_source_id": "UC01-PERSONALIZER",
+    "valid_from": "2025-12-31T12:00:00Z"
+  },
+  {
+    "authorization_id": "UC02-P001-AUTH-OUT",
+    "expires_at": "2026-01-02T12:00:00Z",
+    "issued_at": "2025-12-30T12:00:00Z",
+    "issuer_source_id": "UC02-AUTHORITY",
+    "record_version": 1,
+    "revoked_at": null,
+    "scope": {
+      "action": "DELIVER_ACTIVITY",
+      "activity_id": "UC02-REM-001",
+      "direction": "OUTBOUND",
+      "domain_id": "UC02",
+      "evidence_id": null,
+      "patient_id": "UC02-P001",
+      "target": null,
+      "value_sha256": null
+    },
+    "status": "ACTIVE",
+    "subject_source_id": "UC02-PERSONALIZER",
+    "valid_from": "2025-12-31T12:00:00Z"
+  },
+  {
+    "authorization_id": "UC02-P001-AUTH-IN",
+    "expires_at": "2026-01-01T13:00:00Z",
+    "issued_at": "2026-01-01T11:59:00Z",
+    "issuer_source_id": "UC02-AUTHORITY",
+    "record_version": 1,
+    "revoked_at": null,
+    "scope": {
+      "action": "APPEND",
+      "activity_id": null,
+      "direction": "INBOUND",
+      "domain_id": "UC02",
+      "evidence_id": "UC02-P001-EVD-001",
+      "patient_id": "UC02-P001",
+      "target": {
+        "attribute": "observations",
+        "category": "CLINICAL_RELEVANT",
+        "resource_id": "UC02-P001-OBS-001"
+      },
+      "value_sha256": "3ce7632727c157140f9083a96c9a955610b4e94cb73f64169a22e1b1b818a1a9"
+    },
+    "status": "ACTIVE",
+    "subject_source_id": "UC02-P001-DEVICE",
+    "valid_from": "2026-01-01T11:59:00Z"
+  },
+  {
+    "authorization_id": "UC02-P003-AUTH-OUT",
+    "expires_at": "2026-01-02T12:00:00Z",
+    "issued_at": "2025-12-30T12:00:00Z",
+    "issuer_source_id": "UC02-AUTHORITY",
+    "record_version": 1,
+    "revoked_at": "2026-01-01T10:00:00Z",
+    "scope": {
+      "action": "DELIVER_ACTIVITY",
+      "activity_id": "UC02-REM-001",
+      "direction": "OUTBOUND",
+      "domain_id": "UC02",
+      "evidence_id": null,
+      "patient_id": "UC02-P003",
+      "target": null,
+      "value_sha256": null
+    },
+    "status": "REVOKED",
+    "subject_source_id": "UC02-PERSONALIZER",
+    "valid_from": "2025-12-31T12:00:00Z"
+  },
+  {
+    "authorization_id": "UC02-P004-AUTH-OUT",
+    "expires_at": "2026-01-01T11:30:00Z",
+    "issued_at": "2025-12-30T12:00:00Z",
+    "issuer_source_id": "UC02-AUTHORITY",
+    "record_version": 1,
+    "revoked_at": null,
+    "scope": {
+      "action": "DELIVER_ACTIVITY",
+      "activity_id": "UC02-REM-001",
+      "direction": "OUTBOUND",
+      "domain_id": "UC02",
+      "evidence_id": null,
+      "patient_id": "UC02-P004",
+      "target": null,
+      "value_sha256": null
+    },
+    "status": "ACTIVE",
+    "subject_source_id": "UC02-PERSONALIZER",
+    "valid_from": "2025-12-31T12:00:00Z"
+  }
+]

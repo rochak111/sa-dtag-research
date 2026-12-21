@@ -1,0 +1,236 @@
+[
+  {
+    "clinical_relevant": {
+      "observations": [],
+      "permissions": [
+        {
+          "activity_id": "UC01-REM-001",
+          "authorization_id": "UC01-P001-AUTH-OUT",
+          "decision_id": null,
+          "origin": "INITIAL_FIXTURE",
+          "permission_id": "UC01-P001-PERM-001",
+          "status": "ACTIVE"
+        }
+      ],
+      "restrictions": []
+    },
+    "engagement": {
+      "completed_activities": 0,
+      "engagement_points": 0,
+      "participation_history": []
+    },
+    "last_transition_id": null,
+    "profile": {
+      "domain_id": "UC01",
+      "opted_out_activity_ids": [],
+      "participation_enabled": true,
+      "patient_id": "UC01-P001",
+      "preferred_activity_ids": [
+        "UC01-EDU-001",
+        "UC01-QUIZ-001"
+      ]
+    },
+    "state_version": 1,
+    "updated_at": "2026-01-01T11:00:00Z"
+  },
+  {
+    "clinical_relevant": {
+      "observations": [],
+      "permissions": [],
+      "restrictions": []
+    },
+    "engagement": {
+      "completed_activities": 0,
+      "engagement_points": 0,
+      "participation_history": []
+    },
+    "last_transition_id": null,
+    "profile": {
+      "domain_id": "UC01",
+      "opted_out_activity_ids": [
+        "UC01-QUIZ-001"
+      ],
+      "participation_enabled": true,
+      "patient_id": "UC01-P002",
+      "preferred_activity_ids": [
+        "UC01-REM-001"
+      ]
+    },
+    "state_version": 1,
+    "updated_at": "2026-01-01T11:00:00Z"
+  },
+  {
+    "clinical_relevant": {
+      "observations": [],
+      "permissions": [
+        {
+          "activity_id": "UC01-REM-001",
+          "authorization_id": "UC01-P003-AUTH-OUT",
+          "decision_id": null,
+          "origin": "INITIAL_FIXTURE",
+          "permission_id": "UC01-P003-PERM-001",
+          "status": "REVOKED"
+        }
+      ],
+      "restrictions": []
+    },
+    "engagement": {
+      "completed_activities": 0,
+      "engagement_points": 0,
+      "participation_history": []
+    },
+    "last_transition_id": null,
+    "profile": {
+      "domain_id": "UC01",
+      "opted_out_activity_ids": [],
+      "participation_enabled": true,
+      "patient_id": "UC01-P003",
+      "preferred_activity_ids": [
+        "UC01-REM-001"
+      ]
+    },
+    "state_version": 1,
+    "updated_at": "2026-01-01T11:00:00Z"
+  },
+  {
+    "clinical_relevant": {
+      "observations": [],
+      "permissions": [],
+      "restrictions": []
+    },
+    "engagement": {
+      "completed_activities": 0,
+      "engagement_points": 0,
+      "participation_history": []
+    },
+    "last_transition_id": null,
+    "profile": {
+      "domain_id": "UC01",
+      "opted_out_activity_ids": [],
+      "participation_enabled": false,
+      "patient_id": "UC01-P004",
+      "preferred_activity_ids": [
+        "UC01-EDU-001"
+      ]
+    },
+    "state_version": 1,
+    "updated_at": "2026-01-01T11:00:00Z"
+  },
+  {
+    "clinical_relevant": {
+      "observations": [],
+      "permissions": [
+        {
+          "activity_id": "UC02-REM-001",
+          "authorization_id": "UC02-P001-AUTH-OUT",
+          "decision_id": null,
+          "origin": "INITIAL_FIXTURE",
+          "permission_id": "UC02-P001-PERM-001",
+          "status": "ACTIVE"
+        }
+      ],
+      "restrictions": []
+    },
+    "engagement": {
+      "completed_activities": 0,
+      "engagement_points": 0,
+      "participation_history": []
+    },
+    "last_transition_id": null,
+    "profile": {
+      "domain_id": "UC02",
+      "opted_out_activity_ids": [],
+      "participation_enabled": true,
+      "patient_id": "UC02-P001",
+      "preferred_activity_ids": [
+        "UC02-EDU-001",
+        "UC02-QUIZ-001"
+      ]
+    },
+    "state_version": 1,
+    "updated_at": "2026-01-01T11:00:00Z"
+  },
+  {
+    "clinical_relevant": {
+      "observations": [],
+      "permissions": [],
+      "restrictions": []
+    },
+    "engagement": {
+      "completed_activities": 0,
+      "engagement_points": 0,
+      "participation_history": []
+    },
+    "last_transition_id": null,
+    "profile": {
+      "domain_id": "UC02",
+      "opted_out_activity_ids": [
+        "UC02-QUIZ-001"
+      ],
+      "participation_enabled": true,
+      "patient_id": "UC02-P002",
+      "preferred_activity_ids": [
+        "UC02-REM-001"
+      ]
+    },
+    "state_version": 1,
+    "updated_at": "2026-01-01T11:00:00Z"
+  },
+  {
+    "clinical_relevant": {
+      "observations": [],
+      "permissions": [
+        {
+          "activity_id": "UC02-REM-001",
+          "authorization_id": "UC02-P003-AUTH-OUT",
+          "decision_id": null,
+          "origin": "INITIAL_FIXTURE",
+          "permission_id": "UC02-P003-PERM-001",
+          "status": "REVOKED"
+        }
+      ],
+      "restrictions": []
+    },
+    "engagement": {
+      "completed_activities": 0,
+      "engagement_points": 0,
+      "participation_history": []
+    },
+    "last_transition_id": null,
+    "profile": {
+      "domain_id": "UC02",
+      "opted_out_activity_ids": [],
+      "participation_enabled": true,
+      "patient_id": "UC02-P003",
+      "preferred_activity_ids": [
+        "UC02-REM-001"
+      ]
+    },
+    "state_version": 1,
+    "updated_at": "2026-01-01T11:00:00Z"
+  },
+  {
+    "clinical_relevant": {
+      "observations": [],
+      "permissions": [],
+      "restrictions": []
+    },
+    "engagement": {
+      "completed_activities": 0,
+      "engagement_points": 0,
+      "participation_history": []
+    },
+    "last_transition_id": null,
+    "profile": {
+      "domain_id": "UC02",
+      "opted_out_activity_ids": [],
+      "participation_enabled": false,
+      "patient_id": "UC02-P004",
+      "preferred_activity_ids": [
+        "UC02-EDU-001"
+      ]
+    },
+    "state_version": 1,
+    "updated_at": "2026-01-01T11:00:00Z"
+  }
+]

@@ -1,0 +1,570 @@
+[
+  {
+    "allowed_actions": [
+      "APPEND",
+      "UPSERT"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED",
+      "PERMISSION_CHANGE_REQUEST",
+      "RESTRICTION_CHANGE_REQUEST"
+    ],
+    "capabilities": [
+      "ISSUE_AUTHORIZATION",
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P001"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P002"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P003"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "HEALTHCARE_AUTHORITY",
+    "source_id": "UC01-AUTHORITY",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [],
+    "allowed_feedback_kinds": [],
+    "capabilities": [
+      "VERIFY_EVIDENCE"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P001"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P002"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P003"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "VERIFICATION_SERVICE",
+    "source_id": "UC01-VERIFIER",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "DELIVER_ACTIVITY"
+    ],
+    "allowed_feedback_kinds": [],
+    "capabilities": [
+      "GENERATE_CANDIDATE"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P001"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P002"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P003"
+      },
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PERSONALIZATION_SERVICE",
+    "source_id": "UC01-PERSONALIZER",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "INCREMENT",
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "ACTIVITY_COMPLETION",
+      "SELF_REPORTED_COMPLETION"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P001"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PATIENT",
+    "source_id": "UC01-P001-PATIENT",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P001"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "SIMULATED_DEVICE",
+    "source_id": "UC01-P001-DEVICE",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "INCREMENT",
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "ACTIVITY_COMPLETION",
+      "SELF_REPORTED_COMPLETION"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P002"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PATIENT",
+    "source_id": "UC01-P002-PATIENT",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P002"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "SIMULATED_DEVICE",
+    "source_id": "UC01-P002-DEVICE",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "INCREMENT",
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "ACTIVITY_COMPLETION",
+      "SELF_REPORTED_COMPLETION"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P003"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PATIENT",
+    "source_id": "UC01-P003-PATIENT",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P003"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "SIMULATED_DEVICE",
+    "source_id": "UC01-P003-DEVICE",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "INCREMENT",
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "ACTIVITY_COMPLETION",
+      "SELF_REPORTED_COMPLETION"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PATIENT",
+    "source_id": "UC01-P004-PATIENT",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC01",
+        "patient_id": "UC01-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "SIMULATED_DEVICE",
+    "source_id": "UC01-P004-DEVICE",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND",
+      "UPSERT"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED",
+      "PERMISSION_CHANGE_REQUEST",
+      "RESTRICTION_CHANGE_REQUEST"
+    ],
+    "capabilities": [
+      "ISSUE_AUTHORIZATION",
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P001"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P002"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P003"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "HEALTHCARE_AUTHORITY",
+    "source_id": "UC02-AUTHORITY",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [],
+    "allowed_feedback_kinds": [],
+    "capabilities": [
+      "VERIFY_EVIDENCE"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P001"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P002"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P003"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "VERIFICATION_SERVICE",
+    "source_id": "UC02-VERIFIER",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "DELIVER_ACTIVITY"
+    ],
+    "allowed_feedback_kinds": [],
+    "capabilities": [
+      "GENERATE_CANDIDATE"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P001"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P002"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P003"
+      },
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PERSONALIZATION_SERVICE",
+    "source_id": "UC02-PERSONALIZER",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "INCREMENT",
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "ACTIVITY_COMPLETION",
+      "SELF_REPORTED_COMPLETION"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P001"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PATIENT",
+    "source_id": "UC02-P001-PATIENT",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P001"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "SIMULATED_DEVICE",
+    "source_id": "UC02-P001-DEVICE",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "INCREMENT",
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "ACTIVITY_COMPLETION",
+      "SELF_REPORTED_COMPLETION"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P002"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PATIENT",
+    "source_id": "UC02-P002-PATIENT",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P002"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "SIMULATED_DEVICE",
+    "source_id": "UC02-P002-DEVICE",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "INCREMENT",
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "ACTIVITY_COMPLETION",
+      "SELF_REPORTED_COMPLETION"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P003"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PATIENT",
+    "source_id": "UC02-P003-PATIENT",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P003"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "SIMULATED_DEVICE",
+    "source_id": "UC02-P003-DEVICE",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "INCREMENT",
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "ACTIVITY_COMPLETION",
+      "SELF_REPORTED_COMPLETION"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "PATIENT",
+    "source_id": "UC02-P004-PATIENT",
+    "status": "ACTIVE"
+  },
+  {
+    "allowed_actions": [
+      "APPEND"
+    ],
+    "allowed_feedback_kinds": [
+      "OBSERVATION_REPORTED"
+    ],
+    "capabilities": [
+      "SUBMIT_FEEDBACK"
+    ],
+    "contexts": [
+      {
+        "domain_id": "UC02",
+        "patient_id": "UC02-P004"
+      }
+    ],
+    "record_version": 1,
+    "registered_at": "2025-12-02T12:00:00Z",
+    "role": "SIMULATED_DEVICE",
+    "source_id": "UC02-P004-DEVICE",
+    "status": "ACTIVE"
+  }
+]

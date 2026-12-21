@@ -1,0 +1,72 @@
+[
+  {
+    "claims": {
+      "authorization_id": null,
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "domain_id": "UC01",
+    "event_id": "UC01-P001-EVT-COMPLETION",
+    "occurred_at": "2026-01-01T11:55:00Z",
+    "patient_id": "UC01-P001",
+    "payload": {
+      "activity_id": "UC01-EDU-001",
+      "kind": "ACTIVITY_COMPLETION",
+      "recommendation_id": null
+    },
+    "received_at": "2026-01-01T12:00:00Z",
+    "source_id": "UC01-P001-PATIENT"
+  },
+  {
+    "claims": {
+      "authorization_id": "UC01-P001-AUTH-IN",
+      "evidence_id": "UC01-P001-EVD-001",
+      "verification_id": "UC01-P001-VER-001"
+    },
+    "domain_id": "UC01",
+    "event_id": "UC01-P001-EVT-OBS",
+    "occurred_at": "2026-01-01T11:50:00Z",
+    "patient_id": "UC01-P001",
+    "payload": {
+      "kind": "OBSERVATION_REPORTED",
+      "observation_id": "UC01-P001-OBS-001"
+    },
+    "received_at": "2026-01-01T12:00:00Z",
+    "source_id": "UC01-P001-DEVICE"
+  },
+  {
+    "claims": {
+      "authorization_id": null,
+      "evidence_id": null,
+      "verification_id": null
+    },
+    "domain_id": "UC02",
+    "event_id": "UC02-P001-EVT-COMPLETION",
+    "occurred_at": "2026-01-01T11:55:00Z",
+    "patient_id": "UC02-P001",
+    "payload": {
+      "activity_id": "UC02-EDU-001",
+      "kind": "ACTIVITY_COMPLETION",
+      "recommendation_id": null
+    },
+    "received_at": "2026-01-01T12:00:00Z",
+    "source_id": "UC02-P001-PATIENT"
+  },
+  {
+    "claims": {
+      "authorization_id": "UC02-P001-AUTH-IN",
+      "evidence_id": "UC02-P001-EVD-001",
+      "verification_id": "UC02-P001-VER-001"
+    },
+    "domain_id": "UC02",
+    "event_id": "UC02-P001-EVT-OBS",
+    "occurred_at": "2026-01-01T11:50:00Z",
+    "patient_id": "UC02-P001",
+    "payload": {
+      "kind": "OBSERVATION_REPORTED",
+      "observation_id": "UC02-P001-OBS-001"
+    },
+    "received_at": "2026-01-01T12:00:00Z",
+    "source_id": "UC02-P001-DEVICE"
+  }
+]

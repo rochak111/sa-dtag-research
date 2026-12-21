@@ -1,0 +1,75 @@
+domain_id: UC01
+
+config_version: v1
+catalogue_version: v1
+
+display_name: Type 2 Diabetes Engagement Support
+
+scope_description: >
+  Synthetic engagement support involving predefined educational
+  activities, participation records and authorized reminders.
+  No diagnosis, medication advice or treatment recommendations.
+
+synthetic_only: true
+
+decision_validity_seconds: 900
+
+feedback_catalogue_id: SA-DTAG-FEEDBACK
+feedback_catalogue_version: v1
+
+activities:
+
+  - activity_id: UC01-EDU-001
+    comparison_key: EDUCATION
+    kind: EDUCATIONAL_CHALLENGE
+    title: Diabetes educational module
+    message: Complete the predefined educational module.
+    reward_points: 20
+    selection_rank: 1
+    requires_authorization: false
+    completion_kinds:
+      - COMPLETION
+
+  - activity_id: UC01-QUIZ-001
+    comparison_key: KNOWLEDGE_QUIZ
+    kind: KNOWLEDGE_QUIZ
+    title: Diabetes education quiz
+    message: Complete the configured knowledge quiz.
+    reward_points: 10
+    selection_rank: 2
+    requires_authorization: false
+    completion_kinds:
+      - COMPLETION
+
+  - activity_id: UC01-REF-001
+    comparison_key: REFLECTION
+    kind: REFLECTION
+    title: Engagement reflection
+    message: Record your participation experience.
+    reward_points: 5
+    selection_rank: 3
+    requires_authorization: false
+    completion_kinds:
+      - SELF_REPORTED_COMPLETION
+
+  - activity_id: UC01-CHK-001
+    comparison_key: PARTICIPATION_CHECK_IN
+    kind: PARTICIPATION_CHECK_IN
+    title: Participation check-in
+    message: Submit your participation check-in.
+    reward_points: 5
+    selection_rank: 4
+    requires_authorization: false
+    completion_kinds:
+      - SELF_REPORTED_COMPLETION
+
+  - activity_id: UC01-REM-001
+    comparison_key: AUTHORIZED_REMINDER
+    kind: AUTHORIZED_REMINDER
+    title: Preconfigured care-plan reminder
+    message: A reminder is available for an externally authorized activity.
+    reward_points: 10
+    selection_rank: 5
+    requires_authorization: true
+    completion_kinds:
+      - SELF_REPORTED_COMPLETION

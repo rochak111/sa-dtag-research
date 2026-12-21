@@ -1,0 +1,118 @@
+catalogue_id: SA-DTAG-FEEDBACK
+catalogue_version: v1
+
+definitions:
+
+  - kind: ACTIVITY_COMPLETION
+
+    allowed_source_roles:
+      - PATIENT
+
+    allowed_operations:
+      - category: ENGAGEMENT
+        attribute: completed_activities
+        action: INCREMENT
+
+      - category: ENGAGEMENT
+        attribute: engagement_points
+        action: INCREMENT
+
+      - category: ENGAGEMENT
+        attribute: participation_history
+        action: APPEND
+        resource_reference_required: true
+
+    requires_basic_authorization: false
+
+    enhanced_requirements:
+      evidence_required: false
+      verification_required: false
+      operation_scope_required: false
+
+
+  - kind: SELF_REPORTED_COMPLETION
+
+    allowed_source_roles:
+      - PATIENT
+
+    allowed_operations:
+      - category: ENGAGEMENT
+        attribute: completed_activities
+        action: INCREMENT
+
+      - category: ENGAGEMENT
+        attribute: engagement_points
+        action: INCREMENT
+
+      - category: ENGAGEMENT
+        attribute: participation_history
+        action: APPEND
+        resource_reference_required: true
+
+    requires_basic_authorization: false
+
+    enhanced_requirements:
+      evidence_required: false
+      verification_required: false
+      operation_scope_required: false
+
+
+  - kind: OBSERVATION_REPORTED
+
+    allowed_source_roles:
+      - SIMULATED_DEVICE
+      - HEALTHCARE_AUTHORITY
+
+    allowed_operations:
+      - category: CLINICAL_RELEVANT
+        attribute: observations
+        action: APPEND
+        resource_reference_required: true
+
+    requires_basic_authorization: true
+
+    enhanced_requirements:
+      evidence_required: true
+      verification_required: true
+      operation_scope_required: true
+      max_age_seconds: 3600
+
+
+  - kind: PERMISSION_CHANGE_REQUEST
+
+    allowed_source_roles:
+      - HEALTHCARE_AUTHORITY
+
+    allowed_operations:
+      - category: CLINICAL_RELEVANT
+        attribute: permissions
+        action: UPSERT
+        resource_reference_required: true
+
+    requires_basic_authorization: true
+
+    enhanced_requirements:
+      evidence_required: true
+      verification_required: true
+      operation_scope_required: true
+      max_age_seconds: 3600
+
+
+  - kind: RESTRICTION_CHANGE_REQUEST
+
+    allowed_source_roles:
+      - HEALTHCARE_AUTHORITY
+
+    allowed_operations:
+      - category: CLINICAL_RELEVANT
+        attribute: restrictions
+        action: UPSERT
+        resource_reference_required: true
+
+    requires_basic_authorization: true
+
+    enhanced_requirements:
+      evidence_required: true
+      verification_required: true
+      operation_scope_required: true
+      max_age_seconds: 3600

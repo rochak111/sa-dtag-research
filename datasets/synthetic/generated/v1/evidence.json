@@ -1,0 +1,32 @@
+[
+  {
+    "domain_id": "UC01",
+    "event_content_sha256": "6b121e2b5c9bb58dca4aee2763ef54c9842ac08cbb6ded211308daf19cfda816",
+    "event_id": "UC01-P001-EVT-OBS",
+    "evidence_id": "UC01-P001-EVD-001",
+    "kind": "OBSERVATION_REFERENCE",
+    "observed_at": "2026-01-01T11:50:00Z",
+    "patient_id": "UC01-P001",
+    "record_version": 1,
+    "recorded_at": "2026-01-01T11:58:00Z",
+    "source_id": "UC01-P001-DEVICE",
+    "status": "AVAILABLE",
+    "subject_reference_id": "UC01-P001-OBS-001",
+    "value_sha256": "a5e433fec78b14f09e2aeb4b45fab239e2f0dd00836b75471e736ecade1c072b"
+  },
+  {
+    "domain_id": "UC02",
+    "event_content_sha256": "d63ff56266c76bb5d48dd51195b9983c01543ee89821ff15f184126213bde03e",
+    "event_id": "UC02-P001-EVT-OBS",
+    "evidence_id": "UC02-P001-EVD-001",
+    "kind": "OBSERVATION_REFERENCE",
+    "observed_at": "2026-01-01T11:50:00Z",
+    "patient_id": "UC02-P001",
+    "record_version": 1,
+    "recorded_at": "2026-01-01T11:58:00Z",
+    "source_id": "UC02-P001-DEVICE",
+    "status": "AVAILABLE",
+    "subject_reference_id": "UC02-P001-OBS-001",
+    "value_sha256": "3ce7632727c157140f9083a96c9a955610b4e94cb73f64169a22e1b1b818a1a9"
+  }
+]

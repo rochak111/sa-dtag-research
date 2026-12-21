@@ -1,0 +1,75 @@
+domain_id: UC02
+
+config_version: v1
+catalogue_version: v1
+
+display_name: Home-Based Post-Stroke Rehabilitation Engagement Support
+
+scope_description: >
+  Synthetic engagement support for predefined home-based rehabilitation
+  activities. The system does not generate, prescribe or modify
+  rehabilitation exercises, intensity or clinical treatment.
+
+synthetic_only: true
+
+decision_validity_seconds: 900
+
+feedback_catalogue_id: SA-DTAG-FEEDBACK
+feedback_catalogue_version: v1
+
+activities:
+
+  - activity_id: UC02-EDU-001
+    comparison_key: EDUCATION
+    kind: EDUCATIONAL_CHALLENGE
+    title: Rehabilitation educational module
+    message: Complete the predefined educational module.
+    reward_points: 20
+    selection_rank: 1
+    requires_authorization: false
+    completion_kinds:
+      - COMPLETION
+
+  - activity_id: UC02-QUIZ-001
+    comparison_key: KNOWLEDGE_QUIZ
+    kind: KNOWLEDGE_QUIZ
+    title: Rehabilitation education quiz
+    message: Complete the configured knowledge quiz.
+    reward_points: 10
+    selection_rank: 2
+    requires_authorization: false
+    completion_kinds:
+      - COMPLETION
+
+  - activity_id: UC02-REF-001
+    comparison_key: REFLECTION
+    kind: REFLECTION
+    title: Recovery-support reflection
+    message: Record your participation experience.
+    reward_points: 5
+    selection_rank: 3
+    requires_authorization: false
+    completion_kinds:
+      - SELF_REPORTED_COMPLETION
+
+  - activity_id: UC02-CHK-001
+    comparison_key: PARTICIPATION_CHECK_IN
+    kind: PARTICIPATION_CHECK_IN
+    title: Rehabilitation participation check-in
+    message: Submit your participation check-in.
+    reward_points: 5
+    selection_rank: 4
+    requires_authorization: false
+    completion_kinds:
+      - SELF_REPORTED_COMPLETION
+
+  - activity_id: UC02-REM-001
+    comparison_key: AUTHORIZED_REMINDER
+    kind: AUTHORIZED_REMINDER
+    title: Predefined rehabilitation activity reminder
+    message: A reminder is available for a previously authorized activity.
+    reward_points: 10
+    selection_rank: 5
+    requires_authorization: true
+    completion_kinds:
+      - SELF_REPORTED_COMPLETION

@@ -1,0 +1,176 @@
+[
+  {
+    "domain_id": "UC01",
+    "event_id": "UC01-P001-EVT-COMPLETION",
+    "expected_state_version": 1,
+    "operations": [
+      {
+        "action": "INCREMENT",
+        "claims": {
+          "authorization_id": null,
+          "evidence_id": null,
+          "verification_id": null
+        },
+        "target": {
+          "attribute": "completed_activities",
+          "category": "ENGAGEMENT",
+          "resource_id": null
+        },
+        "value": 1
+      },
+      {
+        "action": "INCREMENT",
+        "claims": {
+          "authorization_id": null,
+          "evidence_id": null,
+          "verification_id": null
+        },
+        "target": {
+          "attribute": "engagement_points",
+          "category": "ENGAGEMENT",
+          "resource_id": null
+        },
+        "value": 20
+      },
+      {
+        "action": "APPEND",
+        "claims": {
+          "authorization_id": null,
+          "evidence_id": null,
+          "verification_id": null
+        },
+        "target": {
+          "attribute": "participation_history",
+          "category": "ENGAGEMENT",
+          "resource_id": "UC01-P001-EVT-COMPLETION"
+        },
+        "value": {
+          "activity_id": "UC01-EDU-001",
+          "kind": "PARTICIPATION_REFERENCE",
+          "participation_kind": "COMPLETION",
+          "recorded_at": "2026-01-01T11:55:00Z"
+        }
+      }
+    ],
+    "patient_id": "UC01-P001",
+    "requested_at": "2026-01-01T12:00:00Z",
+    "source_id": "UC01-P001-PATIENT",
+    "transition_id": "UC01-P001-EVT-COMPLETION-TRN"
+  },
+  {
+    "domain_id": "UC01",
+    "event_id": "UC01-P001-EVT-OBS",
+    "expected_state_version": 1,
+    "operations": [
+      {
+        "action": "APPEND",
+        "claims": {
+          "authorization_id": "UC01-P001-AUTH-IN",
+          "evidence_id": "UC01-P001-EVD-001",
+          "verification_id": "UC01-P001-VER-001"
+        },
+        "target": {
+          "attribute": "observations",
+          "category": "CLINICAL_RELEVANT",
+          "resource_id": "UC01-P001-OBS-001"
+        },
+        "value": {
+          "kind": "OBSERVATION_REFERENCE",
+          "observation_id": "UC01-P001-OBS-001",
+          "observed_at": "2026-01-01T11:50:00Z"
+        }
+      }
+    ],
+    "patient_id": "UC01-P001",
+    "requested_at": "2026-01-01T12:00:00Z",
+    "source_id": "UC01-P001-DEVICE",
+    "transition_id": "UC01-P001-EVT-OBS-TRN"
+  },
+  {
+    "domain_id": "UC02",
+    "event_id": "UC02-P001-EVT-COMPLETION",
+    "expected_state_version": 1,
+    "operations": [
+      {
+        "action": "INCREMENT",
+        "claims": {
+          "authorization_id": null,
+          "evidence_id": null,
+          "verification_id": null
+        },
+        "target": {
+          "attribute": "completed_activities",
+          "category": "ENGAGEMENT",
+          "resource_id": null
+        },
+        "value": 1
+      },
+      {
+        "action": "INCREMENT",
+        "claims": {
+          "authorization_id": null,
+          "evidence_id": null,
+          "verification_id": null
+        },
+        "target": {
+          "attribute": "engagement_points",
+          "category": "ENGAGEMENT",
+          "resource_id": null
+        },
+        "value": 20
+      },
+      {
+        "action": "APPEND",
+        "claims": {
+          "authorization_id": null,
+          "evidence_id": null,
+          "verification_id": null
+        },
+        "target": {
+          "attribute": "participation_history",
+          "category": "ENGAGEMENT",
+          "resource_id": "UC02-P001-EVT-COMPLETION"
+        },
+        "value": {
+          "activity_id": "UC02-EDU-001",
+          "kind": "PARTICIPATION_REFERENCE",
+          "participation_kind": "COMPLETION",
+          "recorded_at": "2026-01-01T11:55:00Z"
+        }
+      }
+    ],
+    "patient_id": "UC02-P001",
+    "requested_at": "2026-01-01T12:00:00Z",
+    "source_id": "UC02-P001-PATIENT",
+    "transition_id": "UC02-P001-EVT-COMPLETION-TRN"
+  },
+  {
+    "domain_id": "UC02",
+    "event_id": "UC02-P001-EVT-OBS",
+    "expected_state_version": 1,
+    "operations": [
+      {
+        "action": "APPEND",
+        "claims": {
+          "authorization_id": "UC02-P001-AUTH-IN",
+          "evidence_id": "UC02-P001-EVD-001",
+          "verification_id": "UC02-P001-VER-001"
+        },
+        "target": {
+          "attribute": "observations",
+          "category": "CLINICAL_RELEVANT",
+          "resource_id": "UC02-P001-OBS-001"
+        },
+        "value": {
+          "kind": "OBSERVATION_REFERENCE",
+          "observation_id": "UC02-P001-OBS-001",
+          "observed_at": "2026-01-01T11:50:00Z"
+        }
+      }
+    ],
+    "patient_id": "UC02-P001",
+    "requested_at": "2026-01-01T12:00:00Z",
+    "source_id": "UC02-P001-DEVICE",
+    "transition_id": "UC02-P001-EVT-OBS-TRN"
+  }
+]

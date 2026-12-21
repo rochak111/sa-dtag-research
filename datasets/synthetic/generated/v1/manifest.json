@@ -1,0 +1,53 @@
+{
+  "configuration_sha256": {
+    "configs/domains/shared_feedback_v1.yaml": "441b868de515e8c5d24db3af35d6ab476bf7c0acb0004614df1c590850b09c30",
+    "configs/domains/uc01.yaml": "3d7d08f65d6fa3d2ff3d82b07da4c4c60e87867b393b2958e285fc3c5818d8a0",
+    "configs/domains/uc02.yaml": "185425fff25a9d901b76af5ff31aaad97baad2995000d8fbbc09519804cf9431"
+  },
+  "contains_experimental_results": false,
+  "contains_real_patient_data": false,
+  "dataset_id": "SA-DTAG-SYNTHETIC-V1",
+  "dataset_version": "v1",
+  "domains": [
+    "UC01",
+    "UC02"
+  ],
+  "files": {
+    "authorizations.json": {
+      "count": 8,
+      "sha256": "7db2ebbe6f6889b73f0267ff743d30eff62b78034711e433080e6fa91867ebe4"
+    },
+    "evidence.json": {
+      "count": 2,
+      "sha256": "7af5b950245ec82189b9742ea8aec4374d4c17200949d46b59b6f8473d918b38"
+    },
+    "feedback_events.json": {
+      "count": 4,
+      "sha256": "1da8fb198d5c2916f10f6d809d0855de1b3c40cce343fbe182d061b6a0e89d7d"
+    },
+    "initial_states.json": {
+      "count": 8,
+      "sha256": "86921b56e758cccef1646f2c760945ca87213bf6064c148e0466c406cddd772c"
+    },
+    "recommendations.json": {
+      "count": 10,
+      "sha256": "1d569dd5b8f2479d1ec7f3df9c239d6fbd01e77b910c9689bfe07984722a3f1b"
+    },
+    "sources.json": {
+      "count": 22,
+      "sha256": "317b540e89886997d41e911e8c15b454c79418721377d5c35187087ee82211cd"
+    },
+    "state_transitions.json": {
+      "count": 4,
+      "sha256": "189220af3390bc27e3400d3d7920174499e7fe480be8ed981ac561412f8ab353"
+    },
+    "verification.json": {
+      "count": 2,
+      "sha256": "8bf26c5d2b39da7a73247467f0c11e7bc7346d8ce3cc60f508236d2149db7462"
+    }
+  },
+  "generator_version": "v1",
+  "purpose": "FORMATIVE_DEVELOPMENT_FIXTURES",
+  "simulation_time": "2026-01-01T12:00:00+00:00",
+  "synthetic_only": true
+}
