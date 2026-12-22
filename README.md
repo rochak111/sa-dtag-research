@@ -51,8 +51,26 @@ for clinical deployment.
 
 ## Current Status
 
-Architecture specification established.
-Implementation and experimental evaluation pending.
+The formative functional prototype is implemented and verified.
+
+- 1024 passing automated tests.
+- Eight successful formative demonstration runs.
+- Two configurable healthcare contexts.
+- Two controlled experimental variants.
+- Deterministic closed-loop simulation.
+
+Prototype research checkpoint: `v0.5.0-prototype`.
+
+See [Prototype Baseline](docs/methodology/PROTOTYPE_BASELINE.md).
+
+Independent summative experimental review, freeze, execution
+and comparative research evaluation remain pending.
+
+Run the formative demonstration with:
+
+```bash
+python scripts/run_prototype_demo.py
+```
 
 ## Architecture Baseline
 
