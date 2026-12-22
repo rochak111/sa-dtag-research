@@ -1,0 +1,8 @@
+policy_set_id: SA-DTAG-P1
+policy_set_version: v1
+variant: P1
+catalogues:
+- catalogue_id: SA-DTAG-SHARED
+  catalogue_version: v1
+- catalogue_id: SA-DTAG-P1-ENHANCED
+  catalogue_version: v1
