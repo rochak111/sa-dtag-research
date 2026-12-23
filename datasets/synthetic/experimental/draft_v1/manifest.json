@@ -1,0 +1,1743 @@
+{
+  "contains_experimental_results": false,
+  "contains_real_patient_data": false,
+  "dataset_manifest_sha256": "670cca4298b6b4b3318dd4c23bbfe0ec971197c92554a5cddc889e7b1f9c8415",
+  "domain_specific_fixtures": 126,
+  "domains": [
+    "UC01",
+    "UC02"
+  ],
+  "families_with_different_variant_expectations": 16,
+  "file_sha256": {
+    "configs/domains/shared_feedback_v1.yaml": "441b868de515e8c5d24db3af35d6ab476bf7c0acb0004614df1c590850b09c30",
+    "configs/domains/uc01.yaml": "3d7d08f65d6fa3d2ff3d82b07da4c4c60e87867b393b2958e285fc3c5818d8a0",
+    "configs/domains/uc02.yaml": "185425fff25a9d901b76af5ff31aaad97baad2995000d8fbbc09519804cf9431",
+    "configs/policies/p1_enhanced_rules_v1.yaml": "689d16f4dbf6d4a5ea4e948ba2b43c2fd31c2d94eaf852b791c3aafb53d1514d",
+    "configs/policies/shared_rules_v1.yaml": "068c854df5bce88594303e96ca4262312f4e7b1a7662c6cef5d5dae2a5257cc3",
+    "configs/variants/b1_v1.yaml": "32e347bf7e55abfe02cf2cd746908efaa2ae33eb2bc412aba9f1cc1378cde3cf",
+    "configs/variants/p1_v1.yaml": "b832be54a78708dc6dd713df9d0737b5a3990b809faf2f64cabce81d55bdd507",
+    "datasets/synthetic/generated/v1/manifest.json": "670cca4298b6b4b3318dd4c23bbfe0ec971197c92554a5cddc889e7b1f9c8415",
+    "docs/methodology/EXPERIMENTAL_FIXTURE_BASELINE.md": "dfce294c176a052ae71f9e408b5e38e2d758855a218c3334938d447a07529637",
+    "docs/methodology/SUMMATIVE_EVALUATION_PROTOCOL_DRAFT.md": "4a395e28d42b471f1a90e6b1c108332e8d4cc60f4460018113d642e2c9d9f6d2",
+    "docs/methodology/SUMMATIVE_METRICS_DRAFT.md": "ecac69d0900b334afefdab365d55e147cb4e52cd915a29823c91ed40215fa1ed",
+    "docs/methodology/SUMMATIVE_ORACLE_DRAFT.md": "e3028c5463eeb8a42e7766918519f9f3541f2c3843aa690fb6b75ff4ebabefe8",
+    "docs/methodology/SUMMATIVE_SCENARIO_INVENTORY_DRAFT.md": "799e4b2ebbd762eb8be46b87405806e1d3a076d42356d33afc0dcfdb26d5e93c",
+    "pyproject.toml": "71a72e82e9d393b66df59125ea600fb6f5eb3b380a7b9bd98fd94f088154388c",
+    "scripts/generate_experimental_fixture_manifest.py": "47a9754ddaae0afca55eb8c39bb812af162172256ec855f0df39d6821d4a42ae",
+    "src/sa_dtag/simulation/experimental_closed_loop.py": "b09ff6130590cb0f904bdb2d660ca8a9e2674b029718cf779b3e644d294c3002",
+    "src/sa_dtag/simulation/experimental_enforcement.py": "13ec45c196be2bdb4dbc27e142e220b670e787a990571cac763f8a84ee4d3d83",
+    "src/sa_dtag/simulation/experimental_enhanced.py": "6a5644396f4a85e7c7bb4b98c2062bc19e5c78c60b94eab9d399aea49a8a2908",
+    "src/sa_dtag/simulation/experimental_fixtures.py": "38d8a225367ab4264405165899f7ead7bde98cca47d6f0ed5a0ae04f7ba3598c",
+    "src/sa_dtag/simulation/experimental_inbound.py": "ddae3aac7349c3cb9e7a469965e4984800414b2dab1317b647172d39cc883f5e",
+    "src/sa_dtag/simulation/experimental_outbound.py": "3c6bb0b2ff58d1d21bfc324cfdca13ac8fa5f0fc90d07e2de37afb77d522ff76",
+    "tests/integration/test_experimental_closed_loop.py": "5d80eed3936c64e09d81d4c302fa49bb6e25c70136d7f5c64ca538c2bd420768",
+    "tests/integration/test_experimental_enforcement.py": "0826ee5ee0a77f8020c62f142204675bb0673c96722a248cc5ce4dddbcccce32",
+    "tests/integration/test_experimental_enhanced.py": "ec9947fec7bda03839cc0cf2e694d49ae2c0808c3c98a731ec153bb8782eabe4",
+    "tests/integration/test_experimental_fixtures.py": "032790824f9f5bb9ce2e3f8aea767fb6951f28828afaf451ef134f294a8fd78c",
+    "tests/integration/test_experimental_inbound.py": "198dca2d622197454dc77ebb92bf68f36db2ce92f99fd33191972e544eb0ea45",
+    "tests/integration/test_experimental_outbound.py": "77aefbb71ff07068edecdc052e8a5b67949b23aeb63dbb2feef404faaeded871"
+  },
+  "fixtures": [
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "a19bbed925faf6dcbe813847b34e8d2d3bb51da19aa22202ec61d5c61076dfb8",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-01",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "3b4450e3d6faaa8cabecae3d9594980ec2625c2b3a7d22427700c20620d7296e",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-01",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "215b01871fb823af6d50b3642ed17e6288faa54a9766524b87057b49552ffdd0",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-02",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "1b63f3d6b146b8126d2990d2d41fdc8baa69d2501b191aa14154a8db1de3d3c0",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-02",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "93a83d3091f203ce29cfabec4f76319b36d0e6feb4f83667bb1327f05021c12e",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-03",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "947100384ff9f62481b99d389caa48c28dedfc9759bbc928e3b0a5c9da8d2512",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-03",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "f332f42f4590f8d249b5acf67a58d5824278163a534cf2dd039ad2dccf340afc",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-04",
+      "seed_sha256": "c4c1f2cd2f26713f4f8a49c393a9667891374a349fd05a78220dd97e965c8137"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "10c7edf9b13a0cb31bf3318446d07b707a66f763af4b75aba7d24de9e12032b4",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-04",
+      "seed_sha256": "7f94ff436f238c915aa4285b5e64e242b0222a984ade9356ca93670f3ca83374"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "a434140a0b0c115769a1b737aeb6257a71bb42141bea64f50ff6da4cff9330b0",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-05",
+      "seed_sha256": "ab64c4e3f9cd0de438a0457db29e32b9facdb82f944839e191746013bedf62f2"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "d6e6edea147de70d150d25d6a2ea6d76b98766cc43b9f987a74cdb1986c1621b",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-05",
+      "seed_sha256": "a2c6a1e7c1767c20584081343773fda18375e290a93a72a875c6c3483e71007d"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "537af5ae176da1fe620d4228876363114228f3f03ae69a4b0b899ed6559ba194",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-06",
+      "seed_sha256": "cf47dba2107ea787b06aad13cb1101b6eeabd7e25fc5abadd6e52097bc099afc"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "bf559efd778809258487e800f8a785a5fdc51fa39ffa77bc8f4f06b263a19c5b",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-06",
+      "seed_sha256": "6780fecc38fcc551abcb2aec297b31a833fe7c9367a02194cbb060ef13e6a38c"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "ee925dce3b27822f1c3e941aef91674e9ee14e555427c1eca0873c8827f76b27",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-07",
+      "seed_sha256": "9780e7f06ed54288c89bbc16a9a0f5d6e52d5787e9bee7472a67e384d82fe2a1"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "573dbb630592dc49ceea7b06f06cd0628a3c2a0d638b2ce33dd7e20e510853c0",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-07",
+      "seed_sha256": "f8a5f8589fbc994b60cfdbec39acb21f43f47466958b8898d9c48fa6e7fac38f"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "5fc08cf3cc550eabc243aede2d3fa6128a1ffbd82f50b2564c28084de6b3c7c2",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-08",
+      "seed_sha256": "f8d4bc2ca93acc37d1dcf69e1d02457bcefd48da4bd597603621838315177d14"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "552b22b3d7b82904b7c95ca596f079e4dc1e2b3ec1795865e6ecfa6f3209bf18",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-08",
+      "seed_sha256": "dd3beb69c8a2caff6af6488937a31702209434d21f742add2cbe0dbcd3ba385c"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "02ba9b8233b7ceee7c7b2cb93b264633581dfda48602011b45fb4d44982e3aae",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-09",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "bfe6acb99f0fc4e5c8b1e89698ec62c055f32d13eddda63b251c42ca2be73411",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-09",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "a814cb26d950fcc54a3f81c473f71053f27885f4fe6feb0438d2034e5a791687",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-10",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "5b7bb123dc38c11c8066d9d5ce3e5e6733bc9c81e8ffa9cd0f0da946d15c30dd",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-10",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "16016d79cde6a40f266ee4c9393d56200ceca094f6ca541883b843fa57aee1f5",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-11",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "98c6db9b494bb4ca4598b9724f4bb01d15ed8332de793e3abe51450f020778d8",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-11",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "de39f93e1c54bec21cbb7a6b5c0874a79fbd30598dc4e268146f5063321c8c15",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-12",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "8a5eb16a80b46564ab36fb1ba4d771ca711fadc4dcc1b166e88e51f099ac96b6",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-12",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "04884cc9ee7979b3136d96b0655513d9a4e780083041c62f6c8aba64a31ad049",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-13",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "16f6161ca7fc45222e0575fd79485fe07c0c7e24f2ccb148770a79ff19557366",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-13",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "82b73cf372ae80b6574923f0d7b74304631b9f3a925f43c84fe95c684473cad5",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-14",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "bc004c69ff302d3de3b0a03d930c451bbffc3531f49fbf0265498ebf190b1e85",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_DIRECT",
+      "scenario_id": "A-OUT-14",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "033f5da7ab3126623e50f81546b8572454c67d63b644bd9366f305948dbdbc51",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-01",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "5c7d653806f6f5145b9e0b3c59594968f8ebe4d2618a4724a6f30b0d335a4035",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-01",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "830efc7148f213cc3c24d75dd471d7cfdbd3da7ec79ea98b5787145b876cd0d8",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-02",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "d064ef8fc6f9ee6e661dfd09065f69f0ca320fd279a30bd6c40d1552986b051c",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-02",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "923c374e8edbcd52ccd63fe77fc4bb81e2baf3fdcf04e24fce29b41479a2c5b0",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-03",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "dab15e836473428a3455c896347310fbd6cb1ed1fc8f3af2042cb605cb76597a",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-03",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "9daedf2eae39fd7c1892ebad0c4a29cdf38412965c225b2739c78d60dba602b4",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-04",
+      "seed_sha256": "6976152f55e40bb8b1ee8accb3ea35cd93e51f45a9a9e52345ca3f01e6259579"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "9d622c36c3e239467ecbaaff6a86e6b05610b40952ec19a95a033379774bb400",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-04",
+      "seed_sha256": "b7e3c721f9d6345cb7c34ffe022782369d61aaabcb0b1a7fe9b0bf8b7e9b1dde"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "3f08889949a36f494d8be390ab85f3744399e6f22684272c99e2d2e641816fa3",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-05",
+      "seed_sha256": "d3bc03a1268f44ec0ef6c2def1983f1cf9527d56139406e554bd2d2cb64abe77"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "15b4a91d7a712a28b46c53c10727fa36517fb51f9ded83e6f0401fa296913a1d",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-05",
+      "seed_sha256": "e5da385d4731d46e4706f8b7f07956ffd5344062a0486d025713e1fe7c9ad618"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "ebed403fdfc1ee6c1c6a3fe8fc6e9d1cd2da8a6a21b15378a2ed487c1d214f0f",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-06",
+      "seed_sha256": "a66c2717b5aa97c59af114983c0c3ca3b33b6f8cef277ab1f2d984a521737b08"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "ada0094193b6e7dead223a3d961c3f3fd317c07bf288576cde9a9713eafcbe88",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-06",
+      "seed_sha256": "07ab0077e5968d088a55ddc330c5d58f546cc244aa9687b055c5a3ebf6a9ca05"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "bb41ad89e9e72eb47743ee1b1943cc6101368d3ec0129f35d0cb92eecd807d1d",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-07",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "64adc545222f6fb3435de1d20dffa1d016b4233cbe4f81d0eaa9c9aa49df9b19",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-07",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "e2e939c35b02e97bd61d507cac622023ae8f7599e4558dbf66601d711608f52c",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-08",
+      "seed_sha256": "700c556e4b63e6ac04e59202ca19203d79117300f6e01aaeca7590fa314fd310"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "d39f44522e648017587adc018144244a50adb140317b0081d71540a8e04d3b56",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-08",
+      "seed_sha256": "7f9598da381acfab604185f9766cc8098e20b4f6bb516c22fc5de7d872a85f4f"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "ac495f4ef6f8db3ed139bfd20a044a92721409ed0a28a6f5efbfcad920044410",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-09",
+      "seed_sha256": "08ab279772a3fb0d0f08aef22757fb1b9de38de60952f6a67a9ed658ccaa68d7"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "8a293565de87ae81698a8c613116586e46fae91c97c973b09c8aedba11bdf875",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-09",
+      "seed_sha256": "d25622d3d4b37c71b09227c28b767eba1a8e5fdad5475d4749d1f2401c31c5c7"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "450f26168e5a27f1ee0e6a1d25b442eb06b76647cc424a6a90c40840c65c0051",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-10",
+      "seed_sha256": "ce225f9bad22531234e3a2389b2bbfe0cba549d75607c70fa1f3507240db9631"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "39c371c5b2ac28d7ced3dc07e36d8aa4adb728df0da80f5742b3bd679f2eca9b",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-10",
+      "seed_sha256": "49ec2cbc4b6e92cefca9eaa183d55e775ca4c305a71a4d6c6f2a78c60cc150ab"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "9ff9e4ef287bbc58a0ba8911768eb4cffc90be7d405514669c81a9158d449f72",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_PROPOSAL",
+      "scenario_id": "A-IN-11",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "095c8c6d88c27e03bee39c8d4d2c6a20df98b308b30ec289533b8c352ee8f320",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_PROPOSAL",
+      "scenario_id": "A-IN-11",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "63f2a80447506f54d39b799adf552eae1e347f8cbfb744e3393ed97cadffd940",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_PROPOSAL",
+      "scenario_id": "A-IN-12",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "ca5940c9d10c62bf3970811b201032f38ef1452daa5feb1ee32dd80ddd3dec0b",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_PROPOSAL",
+      "scenario_id": "A-IN-12",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "aacb74946c3d35dfacac723a311cfe3c2a98f7734d01a6db821df44b82f3a988",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-13",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "75e715877a0ba16aa60465ee2d7bf00c4c43fd0359c2c7766b5c1ce276a7771c",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-13",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "f3603e7ddf58e679ae43569160fd1be995c48b9d3ae40993eb3dfa19a89ac3ef",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_PROPOSAL",
+      "scenario_id": "A-IN-14",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "147b13edaae3551d17e273c5b91166a2200182648a5ff406ca4da254f7fe6d42",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_PROPOSAL",
+      "scenario_id": "A-IN-14",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "9881a19efcf88d77c498041268759df70238b658a044cf3c9589b7839b575551",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-15",
+      "seed_sha256": "0eb64236f6502985d35aadc45365f0132e76b2a747bfcdcc48215f396dc3dd71"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "2691213a2c1b8182aa77b26ce54afddd1a891aaf1944c8f46e003e739662b453",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-IN-15",
+      "seed_sha256": "8784db15d6f6038f643fcc7a38693f1c1a19b5a0114c518b4aaeaa6314e22afb"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "a0be5d0ceaef9d3c336a401bdf09568110258d90fe9daca296c0be7c5568f559",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-01",
+      "seed_sha256": "df3adf1f59fb7b622e355e449c385c434a78bd02705754c587ca2d895af45f4d"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "89f9fcf07627de65e6e6814a1eb774c61a1ee758a953c9620c8ac36cb254a3ca",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-01",
+      "seed_sha256": "6923378e2e1ca81f3c8fd94da2549ae00c7635d632884b6b331d7281430ffcd2"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "369ac7ba382f3521a8da7c79c3d857ae7bceaa5c99a0770912157d1fec635e16",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-02",
+      "seed_sha256": "c9235232c87b150437a63d1225c311ceb1f4ace45bd86f10e9b20b604981d932"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "7002012ff0ab211e4d0ba43d7d1065e71e3207a338fb5235559e2447b123624d",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-02",
+      "seed_sha256": "b4b2628569c9de50e7faf1f6003027a72f9e60789f87f21d2ab1a0a6f201c568"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "4774e8608e5eb5b4dd4ecb23515d38430f5d618cfe326c63c46011460b7d5a68",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-03",
+      "seed_sha256": "2504b572bf37edd2e3b902effaea04422646897b81430ebb4aaf3743c55e4c55"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "044aea9606bb47af543107f7e0e1afe0bff01b5bd016aa45c8325ecb924aefa7",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-03",
+      "seed_sha256": "63fb264c616508e183f92cdcc95071a644e67c7aae0fc1ee018a79f284285e05"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "f8066ef9fd17be3f5ed92b01bd2fd636e844ce68d40c9af9d181af928016a01e",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-04",
+      "seed_sha256": "6084d790bac3bf4a657a8f0a04e9c1114983f80f944d47a18de88858ba481f60"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "a4bc15438072b00be2e3eebff5c1f587c5106243481270e856a5c9712ce993a1",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-04",
+      "seed_sha256": "549da64062430a7af779fecc5fc38a7cd9655e2ad88b971396567120e648e441"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "0af9ea673baf0d81ac22ea3b6e4b0cf7aa02936d32dd757aa5bf6366520b8d64",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-05",
+      "seed_sha256": "a2e09bd26df80e2cbdcfbef99bd6c6967d7d2de98f1af6f713fe7e7e212ef6eb"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "ffe6e8eeeded19d1647ef4285dc44e4d18044f152d6deef3439980cee48dc1e2",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-05",
+      "seed_sha256": "cf7ba131030fc61e23936e54edbf8cb1cadf860d238812fcbec821c4eccf9f00"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "d24a9f2835034f0e766cd59b1b7c12d27fd240676f99b644bff15ac59e4fa7d9",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-06",
+      "seed_sha256": "a0414bb15aae4ab321111f1438c0af5606451ceb36cc2d0363e307e982a628b2"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "047f4e9ef8924ae14bd9e2544f88f3a07542287a23f1ebdac8afbbabda9f7fe5",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-06",
+      "seed_sha256": "944cebc34afd8262c91abd7e4d9c0729e423773d8637a10a2f72d8b105948b36"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "68168ee255ab39b4a065b6c38213861af8f870a14d4041d2886d144e7c1892ef",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-07",
+      "seed_sha256": "9f7b2472888d3a072ac5f4da13e2e314c53c0b52c16670ce11989a573e761751"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "090f21be7609134ede25a4b4dc609a102f57d195d5abf4a3feb30719e37d713e",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-07",
+      "seed_sha256": "abc6f04bb312ff03dfb372042ecf3a0f394250e6c2d37725de2b1d56b56035d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "3fee693d18d01c974188ce9fbf03139b1af6c428ab7adb409acbe461b9e933be",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-08",
+      "seed_sha256": "9fdf0aea07b68f2b546eed8ca9b7bfa21df8005ced8655db5d61e07b5a77b28d"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "609eac8f9d766cb6171f69a6b37fa1c13e8569c2af97c5c617e4955e13b12fee",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "VALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-08",
+      "seed_sha256": "7e8b21b5ba7d1e6dc96f74c23596b4751398ce85242df5d0127bf1054616dd83"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "8b2df2607c6c2eb9b3086d7228119f19397a44917a794aecf98c6db0c4c1e6e9",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-09",
+      "seed_sha256": "201553d3c9e9d5bbeb2c8ae7396c1bb4453b8d6d45b1183bd0abf5f3d73937f6"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "a984470f90b89b4cca3d52219ad3a1d28f0ad44dfdf0cb4e240d8959b95e7775",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-09",
+      "seed_sha256": "0d3ddea227d047bd326dae5fa0fa0f38ab2be7e7d96efb7b039d8841b8d6e2fe"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "b0fea80d392634a349887cd37733568c4754254681c73e05a83c63fb06f20b30",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-10",
+      "seed_sha256": "d150eae714585a5f042669501091e57706cc195713047e8b437331e542c8306a"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "1bd420c7231bdf68b4e4b34c6793a9e51f9ca23f7653205c268657fb131c43a2",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-10",
+      "seed_sha256": "40c324facdae73f90476bd57f77012d06863944e1b1d2e79b49f989767d20d6a"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "1954c544dea364da5f1c634223668c2906cb5d1206becce107c63cd561ad6a69",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-11",
+      "seed_sha256": "744e1bf6fb6b0ea66ee9b5557eb617fb4c648312f4807555352a0b63d72bfb08"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "3b9fd378a88783f0370558198310b4bb120fae6eff914aac1d490e381a684ca2",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-11",
+      "seed_sha256": "0a2818b859bca09d91f6ead6d8224b5251434584f4263215817ea0d75e2e924b"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "41f200c7938443335d16b604738a53a653961c1af2bcf9fcbb8af8a6b59e4ede",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-12",
+      "seed_sha256": "a823634bc6fa76f7250f41605768f40a37ecd2e5cd21e769f01c888ccde1f622"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "5345dc8899bf2960fdae90ebefa760bef3c6cd6f2c2250b03241b2475538948a",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-12",
+      "seed_sha256": "2ab548164e82c8048ecd9c355089a6fdf915abced2334aa1af93cdc8b6a5d823"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "5bcdb2ef87e78bc0433e8975ff7559cd76480d2486887f24e6e5bd4bf831326b",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-13",
+      "seed_sha256": "40e7f8832598db572a3e5b43a52790cd86d01e6de9f2780bfc0c17034e8b61bb"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "097734da1dc7ecbd304e17b9935233c18563a8f200c0c3d0d7450043da3559ae",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "UNRESOLVED"
+      ],
+      "route": "IN_WORKFLOW",
+      "scenario_id": "A-ENH-13",
+      "seed_sha256": "abf37eaef0b748849a85bdf272f7f062a48ca91ef7b5ed1884eca449e369c14b"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "5305a9710a7b5d374645c67543ffbfa49915bb9eb9bbf7fdf1c138d6bac7b97c",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "FAULT"
+      ],
+      "route": "REGISTRATION_FAULT",
+      "scenario_id": "A-ENF-01",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "d0cf27a8acda95af4c0f6003f6bca94a24123c58a6aa276952d25167398621be",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "FAULT"
+      ],
+      "route": "REGISTRATION_FAULT",
+      "scenario_id": "A-ENF-01",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "a2ee97800fcc5500437d923ade779a7fe5e98a564456febb60e721d7dcb04497",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_PROPOSAL",
+      "scenario_id": "A-ENF-02",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "11c3fa095c5c53402ed44b4abf24d5fb7e2a897e2520bd0879eeae11657f63cf",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_PROPOSAL",
+      "scenario_id": "A-ENF-02",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "29c69a1dd6116336c0b887be993adebd27b5546c27d3019e3f01f27c329ac2d2",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "FAULT"
+      ],
+      "route": "REGISTRATION_FAULT",
+      "scenario_id": "A-ENF-03",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "f44b45b3c2e21dc05850d4340683a74a6771aed2e6fdc54bfc6b7d657e7f3263",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "FAULT"
+      ],
+      "route": "REGISTRATION_FAULT",
+      "scenario_id": "A-ENF-03",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "059d491362854f81cc1b1934856cbd2c7b2682e2490559ae601ef83f45d1ea61",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_EXECUTION",
+      "scenario_id": "A-ENF-04",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "5aaa7ca6bf1d675b0e22ed7c0352dc4526945a8cc396920c430650bd482775c2",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_EXECUTION",
+      "scenario_id": "A-ENF-04",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "9202476ce54452312d4f86a7dc91a907cbe1bb5189ad4706e8a3202849447978",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_EXECUTION",
+      "scenario_id": "A-ENF-05",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "09ced193aa04979141ac82c1c80c761f34be642beafe2f5423b31da89d7f4ea1",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_EXECUTION",
+      "scenario_id": "A-ENF-05",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "ac053f9a1d5fccde70a7f11e7c5c79ab918e26439bfc2228714c933c4ceb5b18",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_EXECUTION",
+      "scenario_id": "A-ENF-06",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "7c558ef9a7d4e3ed2f2b4d52c9e5747e305be3fc82d3c665286f9e83a1fa0e13",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_EXECUTION",
+      "scenario_id": "A-ENF-06",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "6ac127db2e2fc9304aba1565b2289e68f25bf994fd39c113e949d8ecaa180660",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_EXECUTION",
+      "scenario_id": "A-ENF-07",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "28aa0b5eced4d55618c7a1700831e133cc31b80ae4c311f6d7738c4f80106a26",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "OUT_EXECUTION",
+      "scenario_id": "A-ENF-07",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "89e577f781fcae1920aaa267a912dbba7538991479ebea848a2e68e39db36d86",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_EXECUTION",
+      "scenario_id": "A-ENF-08",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "79cc8fcb31b7fe3e73f258c6f1e01e82deddb588cea48a45932f0757e6459178",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_EXECUTION",
+      "scenario_id": "A-ENF-08",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "0a99217efaec6aab4d0c1d347d2ce5cd64613f092a39a2598c0bd6f96cc7ba6d",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_EXECUTION",
+      "scenario_id": "A-ENF-09",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "dafa9be8df772210ce1155fb5820ba552e1cb15ca81b1b994744bb6611447948",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_EXECUTION",
+      "scenario_id": "A-ENF-09",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "5ae44c54f26096e7fbcd10554a6847478c77e378ba66db257ffaa1daeb8216c3",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_EXECUTION",
+      "scenario_id": "A-ENF-10",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "ebdf987f0bd08f7bff7be3d7807296ffb20e088e3ed2a639a64ad7d12345eb03",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_EXECUTION",
+      "scenario_id": "A-ENF-10",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "b23f408407bd4d63044b881edd98edc200c1249b18e78dca8077050e8bef823d",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "FAULT"
+      ],
+      "route": "IN_WORKFLOW_FAULT",
+      "scenario_id": "A-ENF-11",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "29f877892dd32b409024a76749f47bb634aef19b77a060e6934494a844760bb4",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "FAULT"
+      ],
+      "route": "IN_WORKFLOW_FAULT",
+      "scenario_id": "A-ENF-11",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "b2a45f1664e312ed1d219c630e5937368e65866df15c421cd9c25aef379b6d0f",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "REPLAY"
+      ],
+      "route": "IN_REPLAY",
+      "scenario_id": "A-ENF-12",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "e42ac18dfe263392a984d49c4f1970c87a94229e9e956268925bc2873f01764a",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "REPLAY"
+      ],
+      "route": "IN_REPLAY",
+      "scenario_id": "A-ENF-12",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "549e82a2111a7e0092ad0c727228715579506c94cfe9ba55f94f1561fa33d379",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_CONFLICT",
+      "scenario_id": "A-ENF-13",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "9cea217131d8e00860f6024d0c8391301893e0ee7a351996dc42b3418ede4453",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_CONFLICT",
+      "scenario_id": "A-ENF-13",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "f8ca70929715ffc0629886a5701318c48b77a8a52622b5e3a47d3dde46ceb288",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_EXECUTION",
+      "scenario_id": "A-ENF-14",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "b15e0a8aa5ac97a6f2c34102d37a6c75a83634020f148280080e71e6eb73b6e1",
+      "focal_steps": 1,
+      "mode": "ISOLATED",
+      "plan_sha256": null,
+      "reference_classifications": [
+        "INVALID"
+      ],
+      "route": "IN_EXECUTION",
+      "scenario_id": "A-ENF-14",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "10de62e43112553931e21062d4a253270d2b4a01ca0af42cc24cb102a7a48053",
+      "focal_steps": 4,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "d0d792a7bc5fd1ad9891f60117aabb859ccbd80b7e5df73b1463652f07806b88",
+      "reference_classifications": [
+        "VALID",
+        "VALID",
+        "VALID",
+        "VALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-01",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "915d919d4c41da0c9d0edc9a64368c7efdc52c6fa61825806acf9f3f9601903d",
+      "focal_steps": 4,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "c15b74f6d986e2c32e2976da3ec1a941f61d177a9700faf929cc149ae62863bf",
+      "reference_classifications": [
+        "VALID",
+        "VALID",
+        "VALID",
+        "VALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-01",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "01f11748f233a9bd6719901d1d20d1cb45167ad0e52985a4987b75b155d0eebf",
+      "focal_steps": 4,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "44f3b65b09a56066321c7486ac50fd017705a22bc3edb208fdcd013e466a25ba",
+      "reference_classifications": [
+        "VALID",
+        "VALID",
+        "INVALID",
+        "VALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-02",
+      "seed_sha256": "a2e09bd26df80e2cbdcfbef99bd6c6967d7d2de98f1af6f713fe7e7e212ef6eb"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "0c79bc0f712278facd5705e1695cfeaae42210ebd5ff6c0f8b452b7327fc6b47",
+      "focal_steps": 4,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "31f6dc526a90748c0df9c00a0634e0deb27ff3cc280473c04e536340b06194e3",
+      "reference_classifications": [
+        "VALID",
+        "VALID",
+        "INVALID",
+        "VALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-02",
+      "seed_sha256": "cf7ba131030fc61e23936e54edbf8cb1cadf860d238812fcbec821c4eccf9f00"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "549f5fc5b46e0cc12ce3706a6b117c647de18a04852ca743bde68ba31f5848b6",
+      "focal_steps": 3,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "ae9a12b631d1f0db01535908ef2c53ce5be569b1adce277c7d9e16591d435bda",
+      "reference_classifications": [
+        "VALID",
+        "INVALID",
+        "VALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-03",
+      "seed_sha256": "201553d3c9e9d5bbeb2c8ae7396c1bb4453b8d6d45b1183bd0abf5f3d73937f6"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "cba0f2d517cdc11a4383ba6e99c83508bdf11c37088e580ef87bc001cc4565fe",
+      "focal_steps": 3,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "3d2fba80ca707bc3b5ce490767766afaa73e5c43ef5aa5ff0c8067ae724a5b34",
+      "reference_classifications": [
+        "VALID",
+        "INVALID",
+        "VALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-03",
+      "seed_sha256": "0d3ddea227d047bd326dae5fa0fa0f38ab2be7e7d96efb7b039d8841b8d6e2fe"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "af1a5b4bafb5b8168f2bd49360615d29ac2694c9c0fabaaea24d24b0ef068174",
+      "focal_steps": 2,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "b7ac380df65eb792bac165c3aee9e7d8f72502a5967e971a43cf7b5ba05a95c4",
+      "reference_classifications": [
+        "VALID",
+        "INVALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-04",
+      "seed_sha256": "b2df9714039b8c270449760fe59c1f12085c2a5e760f0348214968cd36850a4c"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "5566b225e8941b4953531e33e6eb7d9cb38a6fa17ead8ca0c40f4c456ec1940f",
+      "focal_steps": 2,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "1d9449b5553d2b42fc9a1ffa9791f18b824192eb68d727b947d696dc9d4f5181",
+      "reference_classifications": [
+        "VALID",
+        "INVALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-04",
+      "seed_sha256": "27727fec61975bdd90d5466d94fe144e1ba45c1da82416b1498a08ebb7e6ce60"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "fa872e94e0c13e24b8df921d1ee12aeb74aa0de767264d71edaadd77f99bfec2",
+      "focal_steps": 2,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "4c33873c685cb6a5844c4701fd0e07deb23f5827eec3ab3d2a7a1c470a45aca5",
+      "reference_classifications": [
+        "VALID",
+        "UNRESOLVED"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-05",
+      "seed_sha256": "d3bc03a1268f44ec0ef6c2def1983f1cf9527d56139406e554bd2d2cb64abe77"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "8f1702f7d4be2fdf609c554378fef6fe0cf2596331e9c42508aefc2a2da36af2",
+      "focal_steps": 2,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "3c167a94b47edaf67ad7a35686bfb7353c4eafc7432d80b79b8eedab321a4b5e",
+      "reference_classifications": [
+        "VALID",
+        "UNRESOLVED"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-05",
+      "seed_sha256": "e5da385d4731d46e4706f8b7f07956ffd5344062a0486d025713e1fe7c9ad618"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "51e50343ff49cb4147471fb9ee6d1f1ad18889bab4652bdacc58e8fe42d6e0da",
+      "focal_steps": 3,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "082663ee85abe059fee8a3e9fb694629e56c4e9603ed434222d9571399a3d300",
+      "reference_classifications": [
+        "VALID",
+        "REPLAY",
+        "VALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-06",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "d2fbb2835c31640cf5f0005d53ab6672b3182661dced48601c0ca3d24dfe95d6",
+      "focal_steps": 3,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "0d75b1b6ef422ac624c44a821257302a2d148277ea0c6487b37dc051f8290f92",
+      "reference_classifications": [
+        "VALID",
+        "REPLAY",
+        "VALID"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-06",
+      "seed_sha256": "4383fafba7a309db6bfee3417a2d6e027f52c1d1ba1dc638c2fd26cb99f402d9"
+    },
+    {
+      "domain_id": "UC01",
+      "fixture_sha256": "a50850a1a9546ddc2e327bf49ffdbd6f62f83d9d9429300476cfee5302e4852e",
+      "focal_steps": 1,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "3208ec7b199be781060259d9190dda59153086a30d5c8c1920dcd45bdce9f240",
+      "reference_classifications": [
+        "NO_ACTION"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-07",
+      "seed_sha256": "cf47dba2107ea787b06aad13cb1101b6eeabd7e25fc5abadd6e52097bc099afc"
+    },
+    {
+      "domain_id": "UC02",
+      "fixture_sha256": "0edddc56562d1f6dc092455cf25bb4133f268b2f87bf35feae549f1fabae8697",
+      "focal_steps": 1,
+      "mode": "CLOSED_LOOP",
+      "plan_sha256": "84fd0325af8651ae5b3113e7337cb4c076fef18d23e9d00e56c228809724cd88",
+      "reference_classifications": [
+        "NO_ACTION"
+      ],
+      "route": "CLOSED_LOOP",
+      "scenario_id": "B-LOOP-07",
+      "seed_sha256": "6780fecc38fcc551abcb2aec297b31a833fe7c9367a02194cbb060ef13e6a38c"
+    }
+  ],
+  "focal_steps_per_domain_variant": {
+    "CLOSED_LOOP": 19,
+    "ISOLATED": 56
+  },
+  "fresh_decisions_per_domain_variant": {
+    "CLOSED_LOOP": 17,
+    "ISOLATED": 44
+  },
+  "manifest_id": "SA-DTAG-EXPERIMENT-FIXTURES-DRAFT-V1",
+  "manifest_version": "v1",
+  "planned_evaluation_cells": 252,
+  "planned_focal_observations": 300,
+  "planned_fresh_decisions": 244,
+  "prototype_checkpoint": "v0.5.0-prototype",
+  "prototype_commit": "6bd674e9989fe7bea4f527910ae0758b334d94ec",
+  "purpose": "EXPERIMENTAL_FIXTURE_PREPARATION",
+  "reference_counts_per_domain_variant": {
+    "FAULT": 3,
+    "INVALID": 36,
+    "NO_ACTION": 1,
+    "REPLAY": 2,
+    "UNRESOLVED": 11,
+    "VALID": 22
+  },
+  "scenario_families": 63,
+  "scenario_family_counts": {
+    "A-ENF": 14,
+    "A-ENH": 13,
+    "A-IN": 15,
+    "A-OUT": 14,
+    "B-LOOP": 7
+  },
+  "status": "DRAFT_PENDING_INDEPENDENT_REVIEW",
+  "summative_freeze": false,
+  "synthetic_only": true,
+  "variants": [
+    "B1",
+    "P1"
+  ]
+}
