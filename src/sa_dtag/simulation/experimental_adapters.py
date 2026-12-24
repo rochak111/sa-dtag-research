@@ -625,6 +625,67 @@ def execute_in_proposal(context: CaseExecutionContext) -> RouteDispatchResult:
         )
     )
 
+    if registration.decision is None:
+        raise ExperimentalHarnessError(
+            f"IN_PROPOSAL registration returned no decision: {context.case.case_id}"
+        )
+    decision_id = registration.decision.decision_id
+
+    coordinator = CommitCoordinator(
+        conn,
+        policy_provider,
+        configuration_provider,
+        _make_inbound_revalidator(conn),
+    )
+    try:
+        execution = coordinator.commit(
+            fixture.transition,
+            fixture.event,
+            decision_id,
+            fixture.applied_at,
+        )
+    except (
+        CommitConflictError,
+        CommitRevalidationError,
+        CommitPreconditionError,
+        StateVersionConflictError,
+        StateNotFoundError,
+    ) as error:
+        phases.append(
+            _make_phase(
+                "commit_transition",
+                RegistrationPhase.FOCAL,
+                type(error).__name__,
+                occurred_at=fixture.applied_at,
+                details={
+                    "committed": False,
+                    "exception_type": type(error).__name__,
+                    "message": str(error),
+                    "decision_id": decision_id,
+                    "transition_id": fixture.transition.transition_id,
+                },
+            )
+        )
+    else:
+        phases.append(
+            _make_phase(
+                "commit_transition",
+                RegistrationPhase.FOCAL,
+                execution.record.status.value,
+                occurred_at=fixture.applied_at,
+                details={
+                    "committed": True,
+                    "execution_id": execution.record.execution_id,
+                    "decision_id": execution.record.decision_id,
+                    "persisted": execution.persisted,
+                    "replayed": execution.replayed,
+                    "reason_code": execution.record.reason_code,
+                    "state_version_before": execution.record.state_version_before,
+                    "state_version_after": execution.record.state_version_after,
+                },
+            )
+        )
+
     return _build_dispatch_result(context, phases)
 
 
