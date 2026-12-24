@@ -124,8 +124,8 @@ def test_oracle_bundle_loads_exact_specs_and_counts() -> None:
 
     assert bundle.oracle_relpath == ORACLE_DOC_RELPATH.as_posix()
     assert bundle.inventory_relpath == INVENTORY_DOC_RELPATH.as_posix()
-    assert bundle.status == "DRAFT_PENDING_INDEPENDENT_REVIEW"
-    assert bundle.summative_freeze is False
+    assert bundle.status == "FROZEN_FOR_SUMMATIVE_EXECUTION"
+    assert bundle.summative_freeze is True
     assert len(bundle.step_specs) == 75
     assert len(bundle.inventory_specs) == 63
     assert bundle.reference_counts_per_domain_variant == EXPECTED_REFERENCE_COUNTS_PER_DOMAIN_VARIANT
@@ -211,10 +211,11 @@ def test_full_252_cell_evaluation_metrics_and_readonly_discipline(
     assert batch.manifest.scheduled_count == 252
 
     assert report.contains_summative_results is False
-    assert report.manifest_status == "DRAFT_PENDING_INDEPENDENT_REVIEW"
-    assert report.summative_freeze is False
-    assert report.oracle_status == "DRAFT_PENDING_INDEPENDENT_REVIEW"
-    assert report.oracle_summative_freeze is False
+    assert report.manifest_status == "FROZEN_FOR_SUMMATIVE_EXECUTION"
+    assert report.purpose == RunPurpose.VERIFICATION
+    assert report.summative_freeze is True
+    assert report.oracle_status == "FROZEN_FOR_SUMMATIVE_EXECUTION"
+    assert report.oracle_summative_freeze is True
     assert report.scheduled_cell_count == 252
     assert report.evaluated_cell_count == 252
     assert report.failed_cell_count == 0

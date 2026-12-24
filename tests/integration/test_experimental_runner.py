@@ -75,8 +75,8 @@ def test_plan_batch_full_inventory_creates_no_files(tmp_path: Path):
     assert summary.mode_counts == {"CLOSED_LOOP": 28, "ISOLATED": 224}
     assert len(summary.route_counts) == len(ExperimentalRoute)
     assert set(summary.implemented_routes) == set(ExperimentalRoute)
-    assert summary.manifest_status == "DRAFT_PENDING_INDEPENDENT_REVIEW"
-    assert summary.summative_freeze is False
+    assert summary.manifest_status == "FROZEN_FOR_SUMMATIVE_EXECUTION"
+    assert summary.summative_freeze is True
 
 
 def test_execute_batch_reproducible_and_tamper_evident(tmp_path: Path):
@@ -133,9 +133,10 @@ def test_execute_batch_reproducible_and_tamper_evident(tmp_path: Path):
             cell_b.model_dump(exclude={"database_sha256", "database_size_bytes"})
         )
 
-    # Provenance tracks configs, baseline manifest, and draft status honestly.
-    assert res_a.provenance.summative_freeze is False
-    assert res_a.provenance.manifest_status == "DRAFT_PENDING_INDEPENDENT_REVIEW"
+    # Provenance tracks frozen inputs without changing verification purpose.
+    assert res_a.provenance.summative_freeze is True
+    assert res_a.provenance.purpose == RunPurpose.VERIFICATION
+    assert res_a.provenance.manifest_status == "FROZEN_FOR_SUMMATIVE_EXECUTION"
     for relpath in (*TRACKED_CONFIG_FILES, BASELINE_MANIFEST_RELPATH):
         assert relpath in res_a.provenance.tracked_file_sha256
 
@@ -292,7 +293,8 @@ def test_cli_dry_run_execute_and_verify_roundtrip(tmp_path: Path):
     assert dry.returncode == 0, dry.stderr
     dry_payload = json.loads(dry.stdout)
     assert dry_payload["scheduled_count"] == 252
-    assert dry_payload["summative_freeze"] is False
+    assert dry_payload["summative_freeze"] is True
+    assert dry_payload["manifest_status"] == "FROZEN_FOR_SUMMATIVE_EXECUTION"
 
     # Execute subset supporting both comma-separated and repeated flags.
     run_root = tmp_path / "cli_runs"

@@ -611,7 +611,7 @@ def main():
 
     print("\nEXPERIMENTAL FIXTURE MANIFEST VERIFIED")
 
-    print("Independent review pending.")
+    print("Freeze status:", manifest["status"])
 
     print("Summative experimental execution not performed.")
 

@@ -23,7 +23,7 @@
     "docs/methodology/SUMMATIVE_ORACLE_DRAFT.md": "e3028c5463eeb8a42e7766918519f9f3541f2c3843aa690fb6b75ff4ebabefe8",
     "docs/methodology/SUMMATIVE_SCENARIO_INVENTORY_DRAFT.md": "799e4b2ebbd762eb8be46b87405806e1d3a076d42356d33afc0dcfdb26d5e93c",
     "pyproject.toml": "71a72e82e9d393b66df59125ea600fb6f5eb3b380a7b9bd98fd94f088154388c",
-    "scripts/generate_experimental_fixture_manifest.py": "47a9754ddaae0afca55eb8c39bb812af162172256ec855f0df39d6821d4a42ae",
+    "scripts/generate_experimental_fixture_manifest.py": "38f778b76a460c387528476803278dd1b83de453abc90e404683f3634c73e95f",
     "src/sa_dtag/simulation/experimental_closed_loop.py": "b09ff6130590cb0f904bdb2d660ca8a9e2674b029718cf779b3e644d294c3002",
     "src/sa_dtag/simulation/experimental_enforcement.py": "13ec45c196be2bdb4dbc27e142e220b670e787a990571cac763f8a84ee4d3d83",
     "src/sa_dtag/simulation/experimental_enhanced.py": "6a5644396f4a85e7c7bb4b98c2062bc19e5c78c60b94eab9d399aea49a8a2908",
