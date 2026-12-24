@@ -461,7 +461,7 @@ def build_manifest():
 
         "manifest_version": "v1",
 
-        "status": "DRAFT_PENDING_INDEPENDENT_REVIEW",
+        "status": "FROZEN_FOR_SUMMATIVE_EXECUTION",
 
         "purpose": "EXPERIMENTAL_FIXTURE_PREPARATION",
 
@@ -479,7 +479,7 @@ def build_manifest():
 
         "contains_experimental_results": False,
 
-        "summative_freeze": False,
+        "summative_freeze": True,
 
         "domains": list(DOMAINS),
 

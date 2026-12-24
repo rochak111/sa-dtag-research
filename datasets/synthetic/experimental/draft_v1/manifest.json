@@ -1733,8 +1733,8 @@
     "A-OUT": 14,
     "B-LOOP": 7
   },
-  "status": "DRAFT_PENDING_INDEPENDENT_REVIEW",
-  "summative_freeze": false,
+  "status": "FROZEN_FOR_SUMMATIVE_EXECUTION",
+  "summative_freeze": true,
   "synthetic_only": true,
   "variants": [
     "B1",

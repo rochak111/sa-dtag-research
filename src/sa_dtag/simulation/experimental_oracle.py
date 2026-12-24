@@ -155,8 +155,8 @@ class OracleBundle(BaseContract):
     oracle_sha256: str
     inventory_relpath: str
     inventory_sha256: str
-    status: str = "DRAFT_PENDING_INDEPENDENT_REVIEW"
-    summative_freeze: StrictBool = False
+    status: str = "FROZEN_FOR_SUMMATIVE_EXECUTION"
+    summative_freeze: StrictBool = True
     step_specs: tuple[OracleStepSpec, ...]
     inventory_specs: tuple[InventoryScenarioSpec, ...]
     reference_counts_per_domain_variant: dict[str, int]
